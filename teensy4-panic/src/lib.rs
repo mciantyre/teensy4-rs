@@ -135,7 +135,7 @@ impl Led {
 /// caught at compile time. Use this to explore different delays in
 /// debug builds.
 #[derive(Clone, Copy)]
-struct DelayTicks(u32);
+struct DelayTicks(#[allow(unused)] u32);
 impl DelayTicks {
     const fn new(factor: u32) -> Self {
         Self(80_000_000 * factor)

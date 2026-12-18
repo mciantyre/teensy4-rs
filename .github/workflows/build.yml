@@ -28,8 +28,8 @@ jobs:
       run: rustup toolchain install stable --no-self-update --profile minimal --component clippy --target thumbv7em-none-eabihf
     - name: Lint all packages and examples
       run: cargo clippy --verbose --workspace --examples --target thumbv7em-none-eabihf --all-features -- -D warnings
-    - name: Lint host-side tools
-      run: cargo clippy --verbose --package=tools --all-features -- -D warnings
+    - name: Lint all packages for the host
+      run: cargo clippy --verbose --workspace --all-features -- -D warnings
 
   test:
     needs: format
