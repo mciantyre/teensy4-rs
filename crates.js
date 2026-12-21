@@ -1,2 +1,2 @@
-window.ALL_CRATES = ["teensy4_bsp","teensy4_fcb","teensy4_panic","teensy4_pins"];
-//{"start":21,"fragment_lengths":[13,14,16,15]}
+window.ALL_CRATES = [{"c":"teensy4_bsp"},{"c":"teensy4_fcb"},{"c":"teensy4_panic"},{"c":"teensy4_pins"}];
+//{"start":21,"fragment_lengths":[19,20,22,21]}
